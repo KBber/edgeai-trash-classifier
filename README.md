@@ -2,7 +2,7 @@
 
 > **Edge-AI · Computer Vision · Model Compression · Mobile Deployment**
 
-An end-to-end image classification pipeline that trains lightweight CNN backbones (MobileNetV2 / ResNet / custom CNN) on a 245-class Chinese garbage-sorting dataset and deploys the resulting model on Android phones via PyTorch Mobile. This repository accompanies the undergraduate graduation thesis *“基于轻量化神经网络模型的垃圾自动分类系统”* (Yanshan University, 2025).
+An end-to-end image classification pipeline that trains lightweight CNN backbones (MobileNetV2 / ResNet / custom CNN) on a 245-class Chinese garbage-sorting dataset and deploys the resulting model on Android phones via PyTorch Mobile. This repository accompanies the undergraduate graduation thesis “基于轻量化神经网络模型的垃圾自动分类系统”.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org)
