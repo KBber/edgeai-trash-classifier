@@ -1,0 +1,9 @@
+# local.properties: an EXAMPLE file.
+# Android Studio will overwrite this for you the first time you open the
+# project. The example below uses an absolute SDK path on Windows.
+#
+# You can also point at any SDK installation by exporting ANDROID_HOME /
+# ANDROID_SDK_ROOT in your shell, in which case Android Studio / Gradle will
+# pick it up automatically and you don't need this file at all.
+
+sdk.dir=C\:\\Users\\YOUR_USER\\AppData\\Local\\Android\\Sdk

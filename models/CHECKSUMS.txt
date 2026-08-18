@@ -1,0 +1,10 @@
+# SHA-256 placeholders for the trained checkpoints.
+# Real hashes will be added in the first release once the model files are mirrored.
+# (See MODEL_ZOO.md for the download URLs.)
+
+# sha256  mobilenet_pytorch_best.pth
+# sha256  mobilenet_pytorch_epoch30.pth
+# sha256  mobilenet_v2.pt
+# sha256  mobilenet_from_h5.pt
+# sha256  cnn_245_epoch30.h5
+# sha256  mobilenet_245_epoch30.h5

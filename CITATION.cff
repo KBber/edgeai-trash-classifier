@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: |
+  If you use this code in academic work, please cite the thesis as below.
+title: "A Lightweight Edge-AI Vision-Classification System for Fine-Grained Garbage Sorting"
+type: software
+date-released: 2025-06-01
+authors:
+  - family-names: XUE
+    given-names: DingTian
+    affiliation: Yanshan University
+    email: zhongliwansui@outlook.com
+keywords:
+  - edge-AI
+  - computer-vision
+  - image-classification
+  - model-compression
+  - android-deployment
+  - pytorch-mobile
+  - mobilenetv2
+license: MIT
+version: 1.0.0
+preferred-citation:
+  type: thesis
+  title: "基于轻量化神经网络模型的垃圾自动分类系统"
+  author:
+    - family-names: XUE
+      given-names: DingTian
+  institution:
+    name: "Yanshan University, School of Computer Science"
+    address: "Qinhuangdao, Hebei, China"
+  year: 2025
+  month: 6
+repository-code: "https://github.com/KBber/edgeai-trash-classifier"

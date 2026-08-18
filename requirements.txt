@@ -1,0 +1,26 @@
+# Core deep-learning stack
+torch>=1.9.0,<3.0.0
+torchvision>=0.10.0,<1.0.0
+torchaudio>=2.0.0; platform_system != "Windows"  # not used; placeholder for ABI compat
+
+# Mobile deployment / quant helpers (optional)
+torchvision>=0.10.0
+
+# Alternative TF/Keras path
+tensorflow>=2.4.0,<2.15.0
+
+# Image / IO
+Pillow>=8.0.0
+opencv-python>=4.5.0
+matplotlib>=3.4.0
+numpy>=1.19.0
+
+# Desktop demo GUI
+PyQt5>=5.15.0
+
+# Image-acquisition utilities (iconv / etc.)
+requests>=2.25.0
+fake-useragent>=0.1.11
+
+# Visualisation (Grad-CAM)
+scikit-image>=0.18.0

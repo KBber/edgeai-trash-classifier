@@ -1,0 +1,103 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+.python-version
+.conda/
+conda-meta/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.swp
+.DS_Store
+
+# Logs / temp
+*.log
+logs/
+*.tmp
+*.bak
+*.swp
+*~
+
+# Datasets (NEVER commit)
+data/
+datasets/
+*.zip
+*.tar.gz
+*.7z
+*.rar
+
+# Large binary checkpoints (use MODEL_ZOO.md instead)
+*.pth
+*.pt
+*.h5
+*.ptl
+*.tflite
+*.onnx
+*.bin
+
+# Gradle / Android build outputs
+.gradle/
+local.properties
+android/build/
+android/app/build/
+android/app/release/
+android/.gradle/
+android/captures/
+android/.idea/
+*.apk
+*.aab
+*.aar
+*.ap_
+*.dex
+*.class
+
+# Proguard
+mapping.txt/
+crashlytics-build.properties
+
+# Keystores (sensitive)
+*.jks
+*.keystore
+
+# Generated files
+docs/training_plots/_temp/
+results/_temp/
+
+# Tests
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+
+# Notebooks
+.ipynb_checkpoints
+*.ipynb
