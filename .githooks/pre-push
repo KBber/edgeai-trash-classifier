@@ -1,0 +1,26 @@
+#!/bin/sh
+set -eu
+fail() { echo "Push blocked: $*" >&2; exit 1; }
+[ "$1" = origin ] || fail "use origin"
+[ -z "$(git status --porcelain)" ] || fail "dirty worktree"
+head=$(git symbolic-ref HEAD)
+base=$(git rev-parse refs/remotes/origin/main)
+zero=0000000000000000000000000000000000000000
+while read -r src tip dst old; do
+  [ "$src" = "$head" ] && [ "$dst" = "$head" ] || fail "push current branch to same name only"
+  echo "$dst" | grep -Eq '^refs/heads/(feat|fix|docs|test|refactor|chore|perf|ci|build)/[a-z0-9][a-z0-9._-]*$' || fail "use type/short-name"
+  git merge-base --is-ancestor "$base" "$tip" || fail "fetch and integrate origin/main"
+  if [ "$old" != "$zero" ]; then
+    git merge-base --is-ancestor "$old" "$tip" || fail "non-fast-forward"
+  fi
+  git diff --check "$base" "$tip" || fail "whitespace"
+  commits=$(git rev-list "$base..$tip")
+  [ -n "$commits" ] || fail "empty change"
+  for c in $commits; do
+    git log -1 --format=%s "$c" | grep -Eq '^(feat|fix|docs|test|refactor|chore|perf|ci|build|revert)(\([^)]+\))?!?: .+' || fail "commit title $c"
+    names=$(git diff-tree --root -m -r --no-commit-id --name-only --diff-filter=ACMRT "$c")
+    if printf '%s\n' "$names" | grep -Eiv '(^|/)\.env\.example$' | grep -Ei '(^|/)(\.env($|\.)|id_rsa$|id_ed25519$|credentials\.json$|node_modules/|\.venv/)|\.(pem|p12|key|gguf|safetensors|apk)$'; then
+      fail "sensitive or generated files"
+    fi
+  done
+done

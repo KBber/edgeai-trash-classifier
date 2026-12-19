@@ -1,5 +1,11 @@
 # Lightweight Edge-AI Garbage Classification System
 
+**端侧垃圾分类 · Edge classification**
+
+Windows 在仓库根目录运行 [`tools/start.cmd`](tools/start.cmd)，创建 .venv、安装依赖并检查冲突，不自动训练或调用外部服务。
+
+从 [`src/training/train_mobilenet_pytorch.py`](src/training/train_mobilenet_pytorch.py) 开始。检查类别顺序、训练入口及移动端导出结果，训练数据留在本地。 [协作与版本规范](AGENTS.md)
+
 > **Edge-AI · Computer Vision · Model Compression · Mobile Deployment**
 
 An end-to-end image classification pipeline that trains lightweight CNN backbones (MobileNetV2 / ResNet / custom CNN) on a 245-class Chinese garbage-sorting dataset and deploys the resulting model on Android phones via PyTorch Mobile. This repository accompanies the undergraduate graduation thesis “基于轻量化神经网络模型的垃圾自动分类系统”.
